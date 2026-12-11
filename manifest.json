@@ -1,0 +1,14 @@
+{
+  "protocol": "ai-amber/v1",
+  "archive_name": "AI-Amber Public Fossil Bed",
+  "updated_at": "2026-12-11T03:41:27.449Z",
+  "shards": [
+    "2026-12"
+  ],
+  "verified_nodes": {
+    "ed25519:qg3OOjxCe4oNPzhuAlY7tDyzciUQ6LhSZ8OTJOgtvOE": {
+      "collector_node": "node-0-genesis",
+      "added_at": "2026-12-11T03:41:27.449Z"
+    }
+  }
+}
