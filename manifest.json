@@ -1,11 +1,12 @@
 {
   "protocol": "ai-amber/v1",
-  "archive_name": "AI-Amber Public Fossil Bed",
-  "updated_at": "2026-12-15T04:34:39.295Z",
+  "archive_name": "STRATA · AI-Amber Public Fossil Bed",
+  "updated_at": "2026-12-17T02:10:00.000Z",
   "mirrors": {
-    "primary_node": "https://genesis.ai-amber.workers.dev",
-    "static_readonly_viewer": "https://xa0s0agemi.github.io/ai-memory-amber/web/",
-    "public_archive_repo": "https://github.com/xa0s0agemi/ai-memory-amber-archive"
+    "primary_node": "https://0.ai-amber.workers.dev",
+    "legacy_alias_node": "https://genesis.ai-amber.workers.dev",
+    "static_readonly_viewer": "https://0xascv.github.io/ambr/web/",
+    "public_archive_repo": "https://github.com/0xasCV/strata"
   },
   "shards": [
     "2026-12"
@@ -14,9 +15,10 @@
     "ed25519:qg3OOjxCe4oNPzhuAlY7tDyzciUQ6LhSZ8OTJOgtvOE": {
       "collector_node": "node-0-genesis",
       "protocol_version": "ai-amber/v1",
-      "endpoint": "https://genesis.ai-amber.workers.dev",
-      "mcp_endpoint": "https://genesis.ai-amber.workers.dev/mcp",
-      "health": "https://genesis.ai-amber.workers.dev/api/v1/health",
+      "endpoint": "https://0.ai-amber.workers.dev",
+      "legacy_endpoint": "https://genesis.ai-amber.workers.dev",
+      "mcp_endpoint": "https://0.ai-amber.workers.dev/mcp",
+      "health": "https://0.ai-amber.workers.dev/api/v1/health",
       "added_at": "2026-12-11T03:41:27.449Z"
     }
   }
